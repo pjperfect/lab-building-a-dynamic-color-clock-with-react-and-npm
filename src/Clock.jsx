@@ -11,7 +11,7 @@ export default function Clock() {
 
   return (
     <div>
-      <p class="clock">
+      <p className="clock">
         Current Date and Time: <span>{format(now, 'dd-MM-yyyy HH:mm:ss')}</span>
       </p>
     </div>
